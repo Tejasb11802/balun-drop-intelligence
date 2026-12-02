@@ -65,4 +65,4 @@ tests/              pytest suite
 ## Contact
 
 Tejas Bhanushali | MS Data Science, Arizona State University
-linkedin.com/in/tejas-b-6a28aa263 | github.com/Tejasb11802 | (480) 953-6495
+https://www.linkedin.com/in/tejas-bhanushali-6a28aa263/ | github.com/Tejasb11802 | (480) 953-6495
